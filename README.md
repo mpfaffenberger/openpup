@@ -761,4 +761,4 @@ ruff check --fix src tests && ruff format src tests
 
 ## License
 
-MIT. Built on code-puppy. Integration designs inspired by hermes-agent.
+MITNC-1.0. Built on code-puppy. Integration designs inspired by hermes-agent.
